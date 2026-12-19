@@ -60,7 +60,7 @@ smart-environment-logger/
  1. Clone the repo
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/smart-environment-logger.git
+git clone https://github.com/bibid2003/smart-environment-logger.git
 cd smart-environment-logger
 ```
 2. Install dependencies

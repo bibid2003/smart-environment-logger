@@ -1,4 +1,4 @@
- Smart Environment Logger & Dashboard
+ # Smart Environment Logger & Dashboard
 
 A real-time sensor simulation and monitoring system that logs environmental data, detects anomalies, and visualizes everything on an interactive web dashboard.
 
